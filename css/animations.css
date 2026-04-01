@@ -1,0 +1,225 @@
+/* ============================================
+   UNCLE RAY'S BBQ — ANIMATIONS
+   ============================================ */
+
+/* --- Fade Up --- */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-1 { transition-delay: 0.15s; }
+.delay-2 { transition-delay: 0.3s; }
+.delay-3 { transition-delay: 0.45s; }
+.delay-4 { transition-delay: 0.6s; }
+
+/* --- Reveal from sides --- */
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.visible,
+.reveal-right.visible,
+.reveal-up.visible {
+    opacity: 1;
+    transform: translate(0);
+}
+
+/* Stagger delays for reveal-up children */
+.reveal-up.delay-1 { transition-delay: 0.1s; }
+.reveal-up.delay-2 { transition-delay: 0.2s; }
+.reveal-up.delay-3 { transition-delay: 0.3s; }
+
+/* --- Page transition --- */
+body {
+    animation: pageIn 0.6s ease forwards;
+}
+
+@keyframes pageIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* --- Smooth hover lifts --- */
+.menu-card,
+.feature-card,
+.info-card,
+.team-card,
+.event-card,
+.sauce-card,
+.value-card,
+.award-card,
+.package-card {
+    will-change: transform;
+}
+
+/* --- Link underline animation --- */
+.info-link {
+    position: relative;
+    display: inline-block;
+}
+
+.info-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--red-primary);
+    transition: width 0.3s ease;
+}
+
+.info-link:hover::after {
+    width: 100%;
+}
+
+/* --- Button press effect --- */
+.btn:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* --- Gallery shimmer on hover --- */
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.05) 50%,
+        transparent 70%
+    );
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+}
+
+/* --- Stat counter glow --- */
+.stat-number {
+    transition: color 0.3s ease;
+}
+
+.stat:hover .stat-number {
+    text-shadow: 0 0 20px rgba(196, 30, 58, 0.3);
+}
+
+/* --- Nav link magnetic hover --- */
+.nav-link {
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-1px);
+}
+
+/* --- Scroll progress bar --- */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(to right, var(--red-primary), var(--gold));
+    z-index: 10001;
+    transition: width 0.1s linear;
+    width: 0%;
+}
+
+/* --- Mobile menu overlay --- */
+.nav-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.nav-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Form focus animations --- */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    box-shadow: 0 0 0 3px rgba(196, 30, 58, 0.15);
+}
+
+/* --- Toast slide-in --- */
+@keyframes toastIn {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* --- Reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .fade-up,
+    .reveal-left,
+    .reveal-right,
+    .reveal-up {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero-smoke {
+        animation: none;
+    }
+
+    .ribbon-track {
+        animation: none;
+    }
+
+    .scroll-dot {
+        animation: none;
+    }
+}

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Uncle Ray's BBQ</title>
+    <meta name="description" content="Explore Uncle Ray's full menu of slow-smoked meats, scratch-made sides, and homemade desserts.">
+    <meta property="og:title" content="Menu | Uncle Ray's BBQ">
+    <meta property="og:description" content="Explore our full menu — smoked brisket, ribs, pulled pork, scratch-made sides, and more.">
+    <meta property="og:type" content="restaurant.menu">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-uncle">Uncle</span>
+                <span class="logo-rays">Ray's</span>
+                <span class="logo-bbq">BBQ</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="catering.html" class="nav-link">Catering</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="order.html" class="nav-cta">Order Now</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="page-hero page-hero-menu">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <span class="section-tag tag-light fade-up">The Menu</span>
+            <h1 class="page-hero-title fade-up delay-1">Smoked to <span class="text-red">Perfection</span></h1>
+            <p class="page-hero-subtitle fade-up delay-2">Every cut hand-selected. Every rub hand-mixed. Every bite unforgettable.</p>
+        </div>
+    </header>
+
+    <!-- Menu Filter -->
+    <section class="section section-menu">
+        <div class="container">
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="smoked-meats">Smoked Meats</button>
+                <button class="filter-btn" data-filter="sandwiches">Sandwiches</button>
+                <button class="filter-btn" data-filter="sides">Sides</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <!-- Smoked Meats -->
+            <div class="menu-section" id="smoked-meats">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Smoked Meats</h2>
+                    <p class="menu-section-desc">All plates served with two sides, pickles, onions, and white bread.</p>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-brisket"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Texas-Style Brisket</h3>
+                                <div class="menu-item-price">$18.99</div>
+                            </div>
+                            <p>14-hour oak-smoked prime brisket. Sliced or chopped. The one that started it all.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">Signature</span>
+                                <span class="tag">GF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-ribs"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>St. Louis Spare Ribs</h3>
+                                <div class="menu-item-price">
+                                    <span>Half: $16.99</span>
+                                    <span>Full: $22.99</span>
+                                </div>
+                            </div>
+                            <p>Dry-rubbed and glazed with Ray's original sauce. Fall-off-the-bone tender.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">Best Seller</span>
+                                <span class="tag">GF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-pulled-pork"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Pulled Pork Plate</h3>
+                                <div class="menu-item-price">$14.99</div>
+                            </div>
+                            <p>Hickory-smoked pork shoulder, hand-pulled. Carolina vinegar or sweet BBQ sauce.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">Fan Favorite</span>
+                                <span class="tag">GF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-wings"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Smoked Wings</h3>
+                                <div class="menu-item-price">$13.99</div>
+                            </div>
+                            <p>Cherry-wood smoked, flash-fried. Choice of Ray's Hot, Honey BBQ, Carolina Gold, or Dry Rub.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">GF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-turkey"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Smoked Turkey Breast</h3>
+                                <div class="menu-item-price">$15.99</div>
+                            </div>
+                            <p>Pecan-smoked whole turkey breast, sliced to order. Lean, juicy, and full of flavor.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">GF</span>
+                                <span class="tag">Lean</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-sausage"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>House-Made Sausage</h3>
+                                <div class="menu-item-price">$12.99</div>
+                            </div>
+                            <p>Beef and pork sausage links, made in-house with Ray's spice blend. Original or Jalape&ntilde;o-Cheddar.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">House-Made</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="smoked-meats">
+                        <div class="menu-item-image bbq-burnt-ends"></div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Burnt Ends</h3>
+                                <div class="menu-item-price">$19.99</div>
+                            </div>
+                            <p>The pitmaster's candy. Brisket point cubes double-smoked and glazed. Limited daily — get 'em early.</p>
+                            <div class="menu-item-tags">
+                                <span class="tag">Limited</span>
+                                <span class="tag">GF</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sandwiches -->
+            <div class="menu-section" id="sandwiches">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Sandwiches</h2>
+                    <p class="menu-section-desc">Served on a toasted brioche bun with one side. Upgrade to two sides for $2.</p>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-item reveal-up" data-category="sandwiches">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>The Ray Burger</h3>
+                                <div class="menu-item-price">$16.99</div>
+                            </div>
+                            <p>Chopped brisket and pulled pork piled high, topped with coleslaw and Ray's original sauce.</p>
+                            <div class="menu-item-tags"><span class="tag">Signature</span></div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="sandwiches">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Pulled Pork Sandwich</h3>
+                                <div class="menu-item-price">$13.99</div>
+                            </div>
+                            <p>Hand-pulled pork on brioche with pickles and your choice of sauce.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="sandwiches">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Sliced Brisket Sandwich</h3>
+                                <div class="menu-item-price">$16.99</div>
+                            </div>
+                            <p>Thick-sliced brisket with pickled onions and mustard sauce on Texas toast.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="sandwiches">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Smoked Turkey Club</h3>
+                                <div class="menu-item-price">$14.99</div>
+                            </div>
+                            <p>Pecan-smoked turkey, bacon, lettuce, tomato, and avocado ranch on sourdough.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up" data-category="sandwiches">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Sausage Po' Boy</h3>
+                                <div class="menu-item-price">$13.99</div>
+                            </div>
+                            <p>House sausage on a hoagie with grilled peppers, onions, and spicy mustard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sides -->
+            <div class="menu-section" id="sides">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Scratch-Made Sides</h2>
+                    <p class="menu-section-desc">All sides made fresh daily. No cans, no shortcuts.</p>
+                </div>
+                <div class="menu-list menu-list-compact">
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Mac & Cheese</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Smoked Baked Beans</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Creamy Coleslaw</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Collard Greens</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Jalape&ntilde;o Cornbread</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Potato Salad</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Fried Okra</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Street Corn</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Sweet Potato Fries</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="sides">
+                        <h3>Pit Beans & Brisket</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$5.49</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-section" id="desserts">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Desserts</h2>
+                    <p class="menu-section-desc">Homemade and heavenly.</p>
+                </div>
+                <div class="menu-list menu-list-compact">
+                    <div class="menu-item-compact reveal-up" data-category="desserts">
+                        <h3>Banana Pudding</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$5.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="desserts">
+                        <h3>Peach Cobbler</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$6.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="desserts">
+                        <h3>Pecan Pie Slice</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$5.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="desserts">
+                        <h3>Smoked Chocolate Brownie</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$4.99</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-section" id="drinks">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Drinks</h2>
+                    <p class="menu-section-desc">House-made refreshments to wash it all down.</p>
+                </div>
+                <div class="menu-list menu-list-compact">
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Sweet Tea (Bottomless)</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$2.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Fresh-Squeezed Lemonade</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Arnold Palmer</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.49</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Craft Root Beer</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$3.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Local Craft Beer (Draft)</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$6.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Bourbon Peach Smash</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$9.99</span>
+                    </div>
+                    <div class="menu-item-compact reveal-up" data-category="drinks">
+                        <h3>Smoky Margarita</h3>
+                        <span class="dots"></span>
+                        <span class="menu-item-price">$10.99</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sauces -->
+            <div class="menu-section">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Ray's Sauces</h2>
+                    <p class="menu-section-desc">All sauces made in-house. Available by the bottle to take home ($8.99).</p>
+                </div>
+                <div class="sauce-grid">
+                    <div class="sauce-card reveal-up">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #8B1A1A, #C41E3A);"></div>
+                        <h3>Ray's Original</h3>
+                        <p>Sweet, tangy, and smoky. The one that started it all.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span></div>
+                    </div>
+                    <div class="sauce-card reveal-up delay-1">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #D4A843, #C4922A);"></div>
+                        <h3>Carolina Gold</h3>
+                        <p>Mustard-based with a vinegar kick. Perfect on pulled pork.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span></div>
+                    </div>
+                    <div class="sauce-card reveal-up delay-2">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #FF6B35, #E8430A);"></div>
+                        <h3>Texas Heat</h3>
+                        <p>Chipotle, habanero, and ghost pepper. Serious heat.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span></div>
+                    </div>
+                    <div class="sauce-card reveal-up delay-3">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #5C3317, #8B4513);"></div>
+                        <h3>Honey Bourbon</h3>
+                        <p>Local honey, real bourbon, brown sugar. Sweet and rich.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span></div>
+                    </div>
+                    <div class="sauce-card reveal-up">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #4A7023, #6B8E23);"></div>
+                        <h3>Jalape&ntilde;o Lime</h3>
+                        <p>Fresh jalape&ntilde;os, lime zest, cilantro. Bright and zesty.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span></div>
+                    </div>
+                    <div class="sauce-card reveal-up delay-1">
+                        <div class="sauce-color" style="background: linear-gradient(135deg, #8B0000, #4A0000);"></div>
+                        <h3>Reaper's Revenge</h3>
+                        <p>Carolina Reaper sauce. Sign the waiver first.</p>
+                        <div class="heat-level"><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combos -->
+            <div class="menu-section">
+                <div class="menu-section-header">
+                    <h2 class="menu-section-title">Combo Platters</h2>
+                    <p class="menu-section-desc">Can't decide? Don't. Get the best of everything.</p>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-item reveal-up combo-highlight">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>The Pitmaster Platter (Feeds 1-2)</h3>
+                                <div class="menu-item-price">$29.99</div>
+                            </div>
+                            <p>Choice of any 3 meats, 2 sides, cornbread, pickles, and onions.</p>
+                            <div class="menu-item-tags"><span class="tag">Best Value</span></div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up combo-highlight">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>The Family Feast (Feeds 4-6)</h3>
+                                <div class="menu-item-price">$79.99</div>
+                            </div>
+                            <p>1 lb brisket, full rack ribs, 1 lb pulled pork, 4 sausage links, 4 sides, cornbread, and all the fixings.</p>
+                            <div class="menu-item-tags"><span class="tag">Family Size</span></div>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up combo-highlight">
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>The Whole Hog (Feeds 10-12)</h3>
+                                <div class="menu-item-price">$159.99</div>
+                            </div>
+                            <p>3 lbs brisket, 2 full racks ribs, 2 lbs pulled pork, 8 sausage links, 6 large sides, cornbread, sauce sampler, and banana pudding.</p>
+                            <div class="menu-item-tags"><span class="tag">Party Size</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Order CTA -->
+    <section class="section section-page-cta">
+        <div class="container text-center">
+            <h2 class="section-title">Ready to <span class="text-red">Order?</span></h2>
+            <p class="section-subtitle">Skip the line — place your order online for pickup.</p>
+            <a href="order.html" class="btn btn-primary">Order Online</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-uncle">Uncle</span>
+                        <span class="logo-rays">Ray's</span>
+                        <span class="logo-bbq">BBQ</span>
+                    </a>
+                    <p>Authentic slow-smoked barbecue since 1987. Family-owned, community-loved.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook" class="social-link">FB</a>
+                        <a href="#" aria-label="Instagram" class="social-link">IG</a>
+                        <a href="#" aria-label="Twitter" class="social-link">TW</a>
+                        <a href="#" aria-label="Yelp" class="social-link">YP</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="catering.html">Catering</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Visit Us</h4>
+                    <ul>
+                        <li>1234 Smokehouse Lane</li>
+                        <li>Austin, TX 78701</li>
+                        <li>(512) 555-RIBS</li>
+                        <li>hello@uncleraysbbq.com</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Tue - Thu: 11AM – 9PM</li>
+                        <li>Fri - Sat: 11AM – 10PM</li>
+                        <li>Sunday: 11AM – 8PM</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uncle Ray's BBQ. All rights reserved.</p>
+                <p class="footer-credit">Smoked with love in Austin, TX</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+    <script src="../js/main.js"></script>
+</body>
+</html>
